@@ -2,6 +2,9 @@ import React, { useState, useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { getEvaluation, updateEvaluation, calculateScore, generateReport } from '../services/api';
 import { ados2ModuleTTasks, getTotalItemsCount } from '../data/ados2Tasks';
+import ados2Module1Tasks from '../data/ados2Module1Tasks';
+import ados2Module2Tasks from '../data/ados2Module2Tasks';
+import ados2Module4Tasks from '../data/ados2Module4Tasks';
 
 function EvaluationDetail() {
   const { id } = useParams();
@@ -14,16 +17,17 @@ function EvaluationDetail() {
     communication: {},
     social_interaction: {},
     play: {},
+    imagination: {},
     stereotyped_behaviors: {}
   });
   const [currentStep, setCurrentStep] = useState(0);
   const [currentCategory, setCurrentCategory] = useState('communication');
   const [currentItemIndex, setCurrentItemIndex] = useState(0);
   const [guidedMode, setGuidedMode] = useState(true);
+  const [tasks, setTasks] = useState(null);
   
-  const tasks = ados2ModuleTTasks;
-  const categories = ['communication', 'social_interaction', 'play', 'stereotyped_behaviors'];
-  const totalItems = getTotalItemsCount(tasks);
+  const categories = tasks ? Object.keys(tasks) : [];
+  const totalItems = tasks ? getTotalItemsCount(tasks) : 0;
 
   useEffect(() => {
     loadEvaluation();
@@ -33,11 +37,32 @@ function EvaluationDetail() {
     try {
       const response = await getEvaluation(id);
       setEvaluation(response.data);
+      
+      // Seleccionar las tareas según el módulo
+      const moduleId = response.data.module_id;
+      let moduleTasks;
+      
+      if (moduleId === '1') {
+        moduleTasks = ados2Module1Tasks;
+      } else if (moduleId === '2') {
+        moduleTasks = ados2Module2Tasks;
+      } else if (moduleId === '4') {
+        moduleTasks = ados2Module4Tasks;
+      } else if (moduleId === 'T') {
+        moduleTasks = ados2ModuleTTasks;
+      } else {
+        // Por defecto usar Módulo T
+        moduleTasks = ados2ModuleTTasks;
+      }
+      
+      setTasks(moduleTasks);
+      
       // Ensure all score categories are initialized as objects
       const initializedScores = {
         communication: response.data.scores?.communication || {},
         social_interaction: response.data.scores?.social_interaction || {},
         play: response.data.scores?.play || {},
+        imagination: response.data.scores?.imagination || {},
         stereotyped_behaviors: response.data.scores?.stereotyped_behaviors || {}
       };
       setScores(initializedScores);
@@ -73,12 +98,14 @@ function EvaluationDetail() {
   };
 
   const getCurrentTask = () => {
+    if (!tasks) return null;
     const category = tasks[currentCategory];
     if (!category || !category.items) return null;
     return category.items[currentItemIndex];
   };
 
   const handleNext = async () => {
+    if (!tasks) return;
     const category = tasks[currentCategory];
     
     // Guardar automáticamente al avanzar
@@ -100,6 +127,7 @@ function EvaluationDetail() {
   };
 
   const handlePrevious = () => {
+    if (!tasks) return;
     if (currentItemIndex > 0) {
       // Item anterior en la misma categoría
       setCurrentItemIndex(currentItemIndex - 1);
@@ -117,12 +145,16 @@ function EvaluationDetail() {
   };
 
   const isFirstItem = () => {
-    return currentCategory === 'communication' && currentItemIndex === 0;
+    if (!tasks || categories.length === 0) return true;
+    return currentCategory === categories[0] && currentItemIndex === 0;
   };
 
   const isLastItem = () => {
-    return currentCategory === 'stereotyped_behaviors' && 
-           currentItemIndex === tasks.stereotyped_behaviors.items.length - 1;
+    if (!tasks || categories.length === 0) return false;
+    const lastCategory = categories[categories.length - 1];
+    return currentCategory === lastCategory && 
+           tasks[lastCategory] && 
+           currentItemIndex === tasks[lastCategory].items.length - 1;
   };
 
   const getProgress = () => {
@@ -297,10 +329,10 @@ function EvaluationDetail() {
                     fontWeight: '600',
                     marginBottom: '0.75rem'
                   }}>
-                    {tasks[currentCategory].title}
+                    {tasks && tasks[currentCategory] && tasks[currentCategory].title}
                   </span>
                   <h3 style={{ margin: '0.5rem 0', color: '#2c3e50', fontSize: '1.4rem' }}>
-                    {getCurrentTask().name}
+                    {getCurrentTask().code && `${getCurrentTask().code}. `}{getCurrentTask().name}
                   </h3>
                   <p style={{ color: '#7f8c8d', fontSize: '1rem', lineHeight: '1.6' }}>
                     {getCurrentTask().description}
@@ -413,18 +445,45 @@ function EvaluationDetail() {
                   >
                     ← Anterior
                   </button>
-                  <button
-                    onClick={handleNext}
-                    disabled={isLastItem() || scores[currentCategory]?.[getCurrentTask().id] === undefined}
-                    className="btn btn-primary"
-                    style={{ 
-                      flex: 1,
-                      opacity: (isLastItem() || scores[currentCategory]?.[getCurrentTask().id] === undefined) ? 0.5 : 1,
-                      cursor: (isLastItem() || scores[currentCategory]?.[getCurrentTask().id] === undefined) ? 'not-allowed' : 'pointer'
-                    }}
-                  >
-                    {isLastItem() ? 'Última tarea' : 'Siguiente →'}
-                  </button>
+                  
+                  {!isLastItem() ? (
+                    <button
+                      onClick={handleNext}
+                      disabled={scores[currentCategory]?.[getCurrentTask().id] === undefined}
+                      className="btn btn-primary"
+                      style={{ 
+                        flex: 1,
+                        opacity: scores[currentCategory]?.[getCurrentTask().id] === undefined ? 0.5 : 1,
+                        cursor: scores[currentCategory]?.[getCurrentTask().id] === undefined ? 'not-allowed' : 'pointer'
+                      }}
+                    >
+                      Siguiente →
+                    </button>
+                  ) : (
+                    <button
+                      onClick={async () => {
+                        if (scores[currentCategory]?.[getCurrentTask().id] === undefined) {
+                          alert('Por favor, selecciona una puntuación para esta tarea antes de finalizar');
+                          return;
+                        }
+                        // Guardar y calcular
+                        await handleCalculate();
+                      }}
+                      disabled={scores[currentCategory]?.[getCurrentTask().id] === undefined}
+                      className="btn btn-success"
+                      style={{ 
+                        flex: 1,
+                        backgroundColor: scores[currentCategory]?.[getCurrentTask().id] === undefined ? '#95a5a6' : '#27ae60',
+                        opacity: scores[currentCategory]?.[getCurrentTask().id] === undefined ? 0.5 : 1,
+                        cursor: scores[currentCategory]?.[getCurrentTask().id] === undefined ? 'not-allowed' : 'pointer',
+                        border: 'none',
+                        fontSize: '1.1rem',
+                        fontWeight: 'bold'
+                      }}
+                    >
+                      ✓ Finalizar y Calcular Resultados
+                    </button>
+                  )}
                 </div>
 
                 {scores[currentCategory]?.[getCurrentTask().id] === undefined && (

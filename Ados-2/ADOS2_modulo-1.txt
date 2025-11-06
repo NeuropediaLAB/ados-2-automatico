@@ -1,0 +1,1431 @@
+
+Codificacién
+
+Los cédigos generales que se asignan en esta seccién deben completarse de acuerdo al comportamiento mostrado por ei
+nifio a lo largo de toda la sesion de evaluacidn.
+
+Los cédigos deben incluir solo la conducta observada directamente durante la aplicacién del ADOS-2 y no deberian basarse
+
+en el comportamiento informado u observado en otros contextos (p. ej., en las declaraciones de los padres).
+
+= Si el comportamiento del nifio cambia cualitativamente después de un breve periodo inicial de adaptaci6n, los cédigos
+deben basarse en el perfodo posterior, donde ya se ha estabilizado e! comportamiento.
+
+= Los cédigos deben asignarse inmediatamente después de la evaluacién.
+
+= Los cédigos se organizan en cinco grupos principales: “A. Lenguaje y comunicacién’, "B. Interaccién social reciproca’, “C.
+Juego”, “D. Comportamientos estereotipados e intereses restringidos” y “E. Otros comportamientos anormales”.
+
+Al. Nivel general de lenguaje oral no
+
+i
+
+|
+
+A menos que se indique lo contrario, se debe codificar el comportamiento de acuerdo con las expectativas correspondientes a la edad cronoldgica, no
+en comparacion con el nivel de desarrollo o las habilidades de lenguaje expresivo estimadas.
+
+by s
+“onan vues tance lesa ssn eens ameter estes eencattararineecriersyS
+
+Lenguaje y comunicacién
+
+RO a
+
+A2. Frecuencia de la vocalizacién espontanea
+
+ecolalico dirigida a otros
+
+Este ftem codifica la cantidad de vocalizaciones que es-
+tan dirigidas socialmente; las vocalizaciones deben ser
+espontdneas para ser codificadas aqui.
+
+Este item codifica la complejidad del lenguaje ex-
+presivo espontaneo que se produjo durante la se-
+sién. Estos cédigos se aplican solo a palabras con
+significado o aproximaciones de palabras que no
+sean ecolalicas, aunque puedan ser estereotipa-
+das. Una “unidad” que se utiliza de forma rutinaria
+(automatizada) como “buenas noches" se trata
+como una unica palabra.
+
+En el ADOS-2, un contexto pragmatico, como los que se
+mencionan en los cédigos de mas abajo, se define como
+el propésito o la intencién de una determinada vocaliza-
+cién. Por ejemplo, los contextos pragmaticos podrian in-
+cluir (entre otras cosas) hacer peticiones, dirigir la aten-
+
+cién, compartir el disfrute o buscar comodidad.
+0 =Uso regular de verbalizaciones de dos 0 ' mpanire
+
+mas palabras.
+
+0 =Dirige vocalizaciones hacia el familiar 0 cuida-
+
+_..._! 1= Solo uso ocasional de frases; en general dor o al examinador en varios contextos prag-
+
+usa palabras sueltas. maticos. Debe incluir charlar 0 vocalizar para
+ser amigable o para expresar interés, ademas
+
+2=Solo se reconocen palabras sueltas 0
+de para expresar sus necesidades.
+
+aproximaciones de palabras; debe utili-
+zar por lo menos cinco palabras distin- 1= Dirige vocalizaciones al familiar o cuidador o
+tas alo largo de la sesi6n. al examinador consistentemente en un solo
+contexto; o dirige pocas vocalizaciones al fa-
+miliar o cuidador o al examinador en varios
+contextos pragmaticos.
+
+3= Por lo menos una palabra 0 aproxima-
+cién de palabra, pero menos de cinco
+palabras dichas durante la sesién.
+
+2 = Dirige una vocalizacién espordadica al familiar
+o cuidador o al examinador de manera incon-
+sistente en pocos contextos. Puede incluir llo-
+riqueos 0 Ilantos debidos a la frustracién.
+
+4=No hay uso espontdneo de palabras ni
+aproximaciones de palabras.
+
+3 = Parece que las vocalizaciones no estan dirigi-
+das nunca o casi nunca al familiar o cuidador
+0 al examinador; o nunca 0 casi nunca vocali-
+Za.
+
+Apos) Médulo1 | 9
+
+
+Lenguaje y comunicacion (continuacién)
+
+A3. Entonacién de las vocalizaciones o
+verbalizaciones
+
+Este es un item general que se aplica a todas las vocaliza-
+ciones 0 verbalizaciones, incluyendo lloriqueos y Ilantos.
+Las vocalizaciones repetitivas o de expresiones raras sin
+sentido pueden codificarse aqui si la entonacién es in-
+usual. No incluya los casos en los que el nifio tiene un
+volumen generai alto, pero sf codifique los susurros re-
+petidos.
+
+0 =Entonacién normal, con variacién apropiada,
+sin peculiaridades ni rarezas.
+
+1= Poca variacién de timbre o tono; mas bien
+plano o exagerado, o alguna que otra entona-
+cidn peculiar.
+
+2=Entonacién rara o tono de voz y acento ina-
+propiado; o marcadamente plano o con voca-
+lizaciones mecanicas, sin tono; o Ilanto extra-
+fioy algunas vocalizaciones.
+
+8=N/A (no hay suficientes vocalizaciones para
+poder evaluar la entonaci6n; incluye la pre-
+sencia de Ilanto normal y de algunas otras
+vocalizaciones).
+
+‘ovranuaueanceseanceansnesaieaaspasenineyuesacensce eee eaves nese ee AAR
+
+A4. Ecolalia inmediata
+
+La ecolalia inmediata se define como las repeticiones in-
+mediatas que hace el nifio de la ultima emisidn o serie de
+emisiones realizadas por el familiar o cuidador o por el exa-
+minador. No se incluyen aqui las repeticiones de emisiones
+que conducena una respuesta a una pregunta del examina-
+dor o que se utilizan como técnica mnemotécnica en tareas
+especificas. Tenga cuidado de no codificar ecolalia si el nifio
+solo utiliza pocas palabras y las repite con sentido cuando
+otras personas las dicen. Realice la valoracion de acuerdo al
+nivel de lenguaje expresivo del nifio.
+
+Si el nifio utiliza menos de cinco palabras y NO TIENE ha-
+bla ecolalica, codifique con un 8. Si el nifo utiliza menos
+de cinco palabras y TIENE habla ecolalica tal y como ha
+sido descrita anteriormente, utilice el cédigo del 1 al 3
+mas apropiado. El cédigo 0 es el tinico que requiere e|
+uso espontaneo de al menos cinco palabras.
+
+O =No repite el habla de otras personas (Nota:
+requiere a! menos cinco palabras para codifi-
+carse como 0 y no como 8).
+
+1= Eco ocasional del lenguaje.
+
+2 = Repite palabras o frases con frecuencia, pero
+también muestra algo de lenguaje esponta-
+neo, el cual puede ser estereotipado.
+
+3 = El habla consiste principalmente en ecolalia
+inmediata.
+
+8 = No se ha percibido ecolalia, pero el lenguaje
+es demasiado limitado como para valorarlo.
+
+10| Apo?) Médulo1
+
+AS. Uso estereotipado o idiosincrasico de
+
+palabras o frases
+
+En este item se incluye la ecolalia demorada y otras vo-
+calizaciones muy repetitivas con patrones de entonacién
+uniformes. El nifio puede estar intentando transmitir al-
+gin significado con estas palabras 0 frases y pueden ser
+apropiadas para la conversacién hasta cierto punto. Este
+ftem se centra en la caracteristica estereotipada 0 idio-
+sincrasica de las frases 0 en el uso inusual de palabras o
+su asociaci6n arbitraria con algtin significado en particu-
+lar. Los neologismos y las referencias a uno mismo por el
+nombre deben codificarse dentro de este ftem, ademas
+de evidencias claras de errores en ei uso de los pronom-
+bres personales (p. ej., decir tu o él queriendo decir yo).
+Tenga cuidado de no codificar e! lenguaje como repetiti-
+vo cuando esto se deba a que el repertorio linguj/stico del
+nifio es limitado, como en el caso de nifios que utilicen
+solo dos palabras de manera repetida y apropiada. Reali-
+ce la valoracién de acuerdo al nivel de lenguaje expresivo
+del nifio. Las vocalizaciones repetitivas o de pseudopala-
+bras raras no deben codificarse aqui, pero si la entona-
+ci6n es inusual se pueden cadificar en el item “A3. Ento-
+nacion de las vocalizaciones 0 verbalizaciones”.
+
+Si el nifio utiliza menos de cinco palabras y NO TIENE
+habla estereotipada o idiosincrésica, codifique con un 8.
+Si el nifio utiliza menos de cinco palabras y TIENE habla
+estereotipada 0 idiosincrasica, utilice el codigo del 1 al 3
+mas apropiado. El cédigo 0 es el Unico que requiere el
+uso espontaneo de al menos cinco palabras.
+
+O = Nunca 0 casi nunca usa palabras o frases es-
+tereotipadas 0 idiosincrasicas (Nota: requiere
+al menos cinco palabras para ser codificado
+
+como 0 y no como 8).
+
+1= E! uso de palabras 0 frases tiende a ser mas
+repetitivo que en la mayorfa de los nifios con
+el mismo nivel de lenguaje expresivo, pero no
+es claramente raro; u ocasionalmente produ-
+ce vocalizaciones estereotipadas o emplea
+Palabras raras; o emplea frases de forma
+inusual, junto con otro lenguaje espontaneo
+flexible.
+
+2=A menudo utiliza vocalizaciones estereotipa-
+das o palabras o frases raras, junto con len-
+guaje adicional.
+
+3 = Utiliza frecuentemente habla rara o estereo-
+tipada y raramente usa un habla espontanea
+no estereotipada.
+
+8 = El lenguaje es demasiado limitado como para
+valorarlo.
+
+A6. Uso del cuerpo de otro A7. Sefialar
+
+—“€
+
+Este ftem se centra en el uso del cuerpo de otra persona
+como si fuera una herramienta. Requiere el movimien-
+to de una extremidad o de una parte del cuerpo de otra
+persona por parte del nifio, sin que haya habido ante-
+riormente o de modo simultdneo un intento de dirigir la
+atencion de la otra persona mediante la mirada.
+
+0 =No se utiliza el cuerpo de otra persona para
+un objetivo concreto (p. ej. manipular un obje-
+to), excepto en situaciones donde otras estra-
+
+tegias no han funcionado (p. ej., cuando los
+adultos estan conversando y el nifiono puede
+obtener su atencidén) y se da junto con una
+mirada coordinada.
+
+1= Toma la mano del adulto y lo lleva a distintos
+lugares sin una mirada o contacto visual coor-
+dinado, pero no la coloca sobre los objetos ni
+la utiliza como herramienta o para un objetivo
+concreto.
+
+2 = Coloca la mano del adulto u otra parte de su
+cuerpo sobre un objeto; o mueve !a mano del
+adulto cuando esta sujetando algun objeto; o
+usa la mano u otra parte del cuerpo del adulto
+como herramienta ocomo un gesto “del” nifio
+(p. ej., sefialar).
+
+8 = Escasa 0 inexistente comunicacién esponta-
+nea.
+
+Este item describe la accién de sefialar que tiene un
+propésito social y que esta visualmente dirigida, lo que
+incluye sefialar con el propésito de pedir algo o de com-
+partir la atencién. El término “a distancia” en este caso
+implica sefialar sin tocar ni intentar tocar un objeto (el
+objeto diana debe estar a mas de 5 cm de distancia).
+
+O = Sefnala con el dedo {ndice para mostrar una
+referencia dirigida visualmente (mirada coor-
+dinada hacia el objeto y la persona) a objetos
+
+que estan a distancia, en al menos dos activi-
+dades (p. ej. sefiala las burbujas y el globo).
+
+1= Sefiala para referirse a objetos, pero sin la
+flexibilidad ni la frecuencia suficiente como
+para darle un cddigo de O (p. ej., sefiala solo
+una vez como se describe en 0 0 no hay coor-
+dinaci6n de la mirada con el sefialamiento a
+distancia, aunque puede haber alguna voca-
+lizacién); 0 produce una aproximacién de la
+accion de sefialar (coordinada con la mirada
+ocon una vocalizacion) en vez de sefialar con
+el dedo indice; o coordina la mirada 0 la voca-
+lizacién Unicamente con la accion de sefialar
+que incluye tocar una imagen u otros objetos
+cercanos; 0 Sefiala de forma coordinada (con
+mirada 0 con vocalizaci6én) unicamente a una
+persona 0 a si mismo.
+
+2= Sefala unicamente cuando esta cerca de to-
+car o esta tocando un objeto, sin que se coor-
+dine con la mirada o una vocalizacién. No es
+necesario que se trate de un gesto de sefialar
+con el dedo indice bien formado.
+
+3 = No sefiala objetos de ninguna de las maneras
+descritas anteriormente.
+
+Apos) Médulo1 | 11
+
+Lenguaje y comunicaci6n (continuacién)
+
+A8. Gestos
+
+Este ftem incluye el uso de cualquier tipo de gesto di-
+ferente al de sefialar. Los gestos pueden ser conven-
+cionales o idiosincrasicos, pero deben ser comunica-
+tivos y no pueden involucrar el movimiento del cuerpo
+de otra persona ni tocar 0 sostener un objeto. No se
+incluyen los manierismos. Puede incluir gestos que
+forman parte de rutinas (p. ej., Canciones) siempre
+y cuando sean comunicativos, espontdneos y apro-
+piados. Agarrar no se considera un gesto. Se puede
+usar el cédigo 1 si aparece un gesto extrafio que se
+usa de manera apropiada (p. ej., un nifio que mueve
+su cabeza con su mano para decir “sf” 0 “no” consis-
+tentemente).
+
+0 = Uso espontadneo de, por lo menos, dos gestos
+diferentes de cualquier tipo (descriptivo, con-
+vencional, emocional o instrumental, a excep-
+cidn de sefialar); por lo menos uno debe usar-
+se mas de una vez.
+
+1= Uso espontaneo de gestos descriptivos, con-
+vencionales, instrumentales 0 emocionales,
+pero exagerados o limitados en el rango ola
+variedad de contextos (p. ej., un solo gesto o
+yarios usados solamente una vez cada uno).
+En este codigo se puede codificar ei gesto
+comunicativo de intentar alcanzar objetos*,
+pero no como parte del cédigo 0.
+
+2 = No hay un uso espontaneo de gestos descrip-
+tivos, convencionales, instrumentales 0 emo-
+cionales; o solo hay un uso inapropiado (p. ej.,
+un nifio que hace el gesto de “mas” cuando
+quiere que algo termine o pare).
+
+8 = N/A (p. ¢j., limitado por alguna dificultad mo-
+tora severa).
+
+1
+
+N. del A.: Este gesto se describe como el gesto que realizan los
+nifios para intentar alcanzar algo 0 para comunicar que quieren
+alcanzar un objeto que estd fuera de su alcance. En concreto, im-
+plica que el nifio extienda los brazos y realice un gesto de agarrar
+dirigido hacia el objeto que quiere.
+
+12| Apes) Moédulo 1
+
+
+Interacci6n social reciproca
+
+RO
+
+=  Codifique de acuerdo con las expectativas correspondientes a la edad cronolégica, no en comparaci6n con el nivel de desarrolto o las habilidades de
+
+2, lenquaje expresivo estimadas. €
+Mc cc ee
+
+B1. Contacto visual inusual B3. Expresiones faciales dirigidas a otros
+
+La codificacién de este ftem requiere que se distinga
+entre la mirada apropiada que es inequivoca, flexible,
+modulada socialrnente, que se utiliza para varios pro-
+posites, y la que es limitada por ser poco flexible, ina-
+propiada o por utilizarse en pocos contextos. Si el nifio
+es timido al comienzo pero su mirada cambia marcada
+y consistentemente a medida que se va sintiendo mas
+comodo, no codifique las primeras impresiones acerca
+de su contacto visual. Sin embargo, si el contacto visual
+no mejora, la codificaci6n se debe basar en lo observa-
+do, a pesar de que el nifio parezca timido. No codifique el
+contacto visual que se produce entre el nifio y los adultos
+distintos al examinador que estén presentes en la sala de
+evaluacién.
+
+O = Mirada apropiada, con cambios sutiles entre-
+mezclados con otro tipo de comunicacién.
+
+2 =Establece un contacto visual modulado po-
+bremente para iniciar, terminar o regular una
+interacci6n social.
+
+‘mvevvcuraeoureescuagoeiaeoveneszcaaneucnatincaeeee ccna aceaaanuntansnenancateaeepeaareeeenee
+
+B2. Sonrisa social correspondida
+
+Este {tem esta relacionado con la respuesta facial del
+nifio frente a una sonrisa 0 una interaccién verbal amis-
+tosa 0 juguetona hecha por el examinador o por el fami-
+liar o cuidador durante la actividad “Respuesta a la son-
+risa social",
+
+O=Sonrie inmediatamente en respuesta a una
+de las dos primeras sonrisas brindadas por
+parte del examinador o del familiar 0 Ccuida-
+
+dor. Esto debe ser un cambio evidente que va
+de no sonrefr a una respuesta clara de sonrisa
+que no haya sido incitada por una peticion es-
+pecifica (p. ej.,“Enséhame cémo sonries").
+
+1= Sonrisa demorada 0 parcial en respuesta a
+una de las dos primeras sonrisas del exami-
+nador o del familar 0 cuidador; 0 sonrie de
+manera total o parcial inicamente después
+de mas de dos sonrisas por parte del familiar
+0 cuidador o del examinador; 0 sonrie Unica-
+mente en respuesta a una peticion especifica.
+
+2 = Sonrie de manera total o parcial a un adulto
+unicamente después de que le hayan hecho
+cosquillas o le hayan tocado de alguna mane-
+ra; 0 en respuesta a una accion repetida que
+incluye un componente fisico (incluso aun-
+que no se llegue a tocar al nifio).
+
+3 = No sonrie en respuesta a otra persona.
+
+‘ovveenvavoneerteanereeeenceaieacaraaenreerescczorstasa
+
+B4. Integracion de la mirada y otras conductas
+
+La codificacién de este ftem debe indicar si las expresio-
+nes faciales del nifio estan dirigidas a otra persona con
+la intencién de comunicar emociones (p. ej., disfrute o
+frustracién) 0 cogniciones (p. ej., desconcierto o escepti-
+cismo). Las expresiones faciales que se dirigen a objetos
+o que no estan dirigidas a algo en particular no se codifi-
+can aqui. Codifique las expresiones faciales apropiadas o
+ligeramente exageradas si ocurrieran, aunque haya tam-
+bién expresiones extrafias.
+
+0 =Dirige al familiar 0 cuidador o al examinador
+diversas expresiones faciales apropiadas con
+laintencién de comunicar estados emociona-
+les o cognitivos.
+
+1= Dirige algunas expresiones faciales al examina-
+dor o al familiar o cuidador (p. ej., Unicamente
+dirige a los demas expresiones que indican emo-
+ciones extremas, u ocasionalmente dirige una
+variedad mas amplia de expresiones). Se puede
+asignar este cddigo a un nifio que muestre poca
+variedad de expresiones faciales. pero que dirige
+la mayoria de sus expresiones 2 otra persona.
+
+2=No dirige expresiones faciales apropiadas a
+los demas.
+
+Tce Uuaan een
+
+durante las iniciaciones sociales
+
+Este item se centra en la calidad de los intentos por parte
+del nifio de iniciar una interaccidn, en particular la integra-
+cién de la mirada con otros comportamientos, y no en la
+frecuencia con la que ocurren. A la hora de asignar el cd-
+digo tenga en cuenta los intentos de pedir ayuda u otras
+iniciaciones altamente motivadas. Asigne la codificacién
+de acuerdo a la mayoria de estos intentos y no al mejor
+de ellos. Se pueden codificar aqui las iniciaciones hacia el
+examinador y el familiar o cuidador.
+
+0 = Utiliza eficientemente el contacto visual junto
+con palabras o vocalizaciones o gestos para
+cornunicar una intenci6n social.
+
+1= Utiliza el contacto visual y otras estrategias
+indepedientemente uno de otro para comuni-
+car una intenci6n social (esto es, utiliza tan-
+to el contacto visual como la vocalizacién en
+diferentes momentos, pero no los coordina
+entre sf).
+
+2 = Utiliza o el contacto visual u otras estrategias
+(vocalizacién, gestos) para comunicar inten-
+cién social.
+
+3=No utiliza ni contacto visual ni otras estra-
+tegias para comunicar intenci6n social; 0 no
+hay iniciaciones sociales.
+
+Apo) Modulo 1 | 13
+
+Interaccion social reciproca (continuacién)
+
+B5. Disfrute compartido durante Ja interaccién
+
+|
+
+Ld
+
+Codifique {as muestras de disfrute que el nifio dirige du-
+rante cualquiera de las actividades o presiones. Este {tem
+no se debe utilizar para indicar el estado emociona! ge-
+neral del nifio durante la evaluacidn. La codificacién se
+aplica a la habilidad de! nifio de demostrar o expresar dis-
+frute al examinador, en lugar de limitarse simplemente a
+interactuar 0 reaccionar.
+
+[ O = Da muestras claras de disfrute con el exami-
+
+nador que son pertinentes al contexto y que
+suceden en mas de una actividad. Debe in-
+cluir disfrute en al menos una actividad que
+no sea de naturaleza puramente fisica (p. ¢j.,
+no codificar durante las cosquillas).
+
+1= Muestra cierto disfrute adecuado al contex-
+to en las interacciones con el examinador; 0
+proporciona una muestra clara de disfrute
+dirigida a! examinador durante una sola inte-
+racci6n (puede ser de naturaleza fisica).
+
+eg
+
+2 = Muestra escaso 0 nulo disfrute en la interac-
+cion con el examinador, pero muestra disfrute
+en sus propias actividades, en la interaccién
+con el familiar o cuidador o en los componen-
+tes no interactivos de los materiales o activi-
+dades del ADOS-2.
+
+3 = Muestra poco o ningtin disfrute expresado
+durante Ia evaluacién y poco interés en los ju-
+guetes.
+
+14| aves7 Médulo 1
+
+B6. Respuesta al nombre
+
+Este item codifica la respuesta del nino cuando escucha
+su nombre durante una presién concreta. Una respuesta
+completa se define como la accidn de orientarse hacia la
+persona que le llama por su nombre y establecer contac-
+to visuai con ella. Se especifica el nimero de presiones,
+ya que a medida que se brindan oportunidades aumenta
+la probabilidad de que el nifio responda.
+
+Si el nifio verbaliza adecuadamente sin establecer con-
+tacto visual! en respuesta a cualquiera de las dos prime-
+ras presiones del examinador, se empezaria de nuevo la
+jerarqufa de presiones y no se codificaria la presi6n o pre-
+siones iniciales (es decir, la primera presion del examina-
+dor tras reiniciar la actividad después de una respuesta
+ora! se considera Ja primera presién del examinador en la
+codificacién).
+
+los dos primeros intentos realizados por el
+examinador,
+
+| 0 = Mira hacia el examinador y establece contac-
+| to visual inmediatamente en a! menos uno de
+
+1= Mira hacia el familiar 0 cuidador y establece
+contacto visual después del primer o segun-
+do intento de Ilamarle solo por su nombre; o
+responde en el tercer o cuarto intente del exa-
+minador de llamarle solo por su nombre.
+
+2 = No establece contacto visual con e! examina-
+dor o e! familiar o culdador inmediatamente
+después de haberle llamado por sunombre en
+seis ocasiones, pero cambia ia orientacién de
+la mirada brevemente (sin contacto visual); 0
+cambia la orientacién de la mirada con cierto
+retraso; o mira al menos una vez cuando se
+hace una vocalizacion o verbalizacién que le
+resulte interesante o familiar (p. ej., chasqui-
+dos con la lengua, “iQue te pilio!”..).
+
+3=No mira hacia el examinador o e! familiar o
+cuidador después de cualquier intento pura-
+mente verbal u oral para intentar conseguir su
+atencion.
+
+B7. Pedir B8. Dar
+
+La accion de pedir se define como una indicacién con-
+vencional mediante gestos, contacto visual, vocalizacio-
+nes, expresiones faciales, etc. de que el nifio desea una
+accion u objeto en particular. Esto puede incluir peticio-
+nes de una rutina social, del globo, del animal a control
+remoto, de las burbujas 0 de otros objetos y acciones,
+siempre y cuando tengan relacién con un suceso u ob-
+jeto en particular. No se incluye aqui el deseo general de
+que le tengan en brazos. No incluya en esta codificacién
+las peticiones hechas durante la actividad “Merienda” o
+si el nifio pidié retirarse de la habitacion. Si el nifio utiliza
+mas de una estrategia para pedir distintos objetos 0 ac-
+tividades, codifique la de mayor nivel (es decir, la que se
+acerque mas al cédigo de 0).
+
+0 = Exhibe una integracién apropiada del contac-
+to visual y, por lo menos, un comportamiento
+mas (p. ej., una vocalizacion, gesto o alcanzar-
+
+le un objeto a un adulto) para pedir burbujas,
+el animal a control remoto, la rutina con obje-
+tos 0 la rutina social. Debe incluir el estableci-
+miento del contacto visual con el adulto y una
+indicacién clara de que quiere que el adulto
+haga o le dé algo (p. ej., persistiendo con la pe-
+ticién si el adulto hace una pausa antes de
+responder). No incluye el hecho de tirar de la
+mano del examinador ni colocarla sobre un
+objeto o sobre sf mismo.
+
+1= Realiza uno o mas de los comportamientos
+descritos en el cédigo O para pedir el ani-
+mal, las burbujas o una rutina sin integrar el
+contacto visual con otros comportamientos
+como pueden ser las vocalizaciones o los
+gestos. Este cédigo incluye alcanzarle un ob-
+jeto a un adulto sin mirarlo, o mirarlo sin otro
+comportamiento que lo acompafie, o breves
+peticiones sin persistir en el intento. No inclu-
+ye tirar del brazo del examinador ni colocar su
+mano sobre un objeto o sobre sf mismo.
+
+2 = No hace una peticién directa, como las espe-
+cificadas en 0 01, pero usa alguin medio fisico
+para pedir al menos unaacci6n como parte de
+una rutina (p. ej., tira de la mano del examina-
+dor hacia un objeto o hacia sf mismo).
+
+3 = Puede participar en las rutinas o tratar de ac-
+tivar el objeto mediante vocalizaciones, gol-
+pes u otras acciones (p. ej., soplar) sin mirar
+al adulto ni vocalizar para pedir ayuda, pero
+nolo pide como se especificd previamente.
+
+Este item describe el hecho de alcanzar o entregar un
+objeto a otra persona en diversos contextos, incluyendo
+compartir y conseguir ayuda. No requiere contacto visual
+pero si implica entregar un objeto de manera indepen-
+diente y espontanea.
+
+0 = Entrega espontaneamente juguetes u objetos
+a otras personas en multiples contextos du-
+rante la evaluaci6n con el ADOS-2, incluyendo
+
+entregar juguetes, comida 0 comida de jugue-
+te con el propdsito de compartir.
+
+1= Mas de un ejemplo en el que da objetos a
+otras personas con el proposito de recibir
+ayuda (p. ej., para hacer funcionar un jugue-
+te o para abrir algtin recipiente de comida) o
+como parte de una rutina. Puede ocurrir uni-
+camente en un contexto, pero debe repetirse
+de manera espontanea, sin que se provoque
+especificamente por parte de otros.
+
+2 = Nunca 0 casi nunca da algo a otra persona.
+
+TE
+
+B9. Mostrar
+
+Mostrar se define como orientar o colocar de manera
+deliberada un objeto donde sea visible para otra perso-
+na, sin el propdsito aparente de conseguir ayuda o de
+participar en una rutina. Para obtener ¢i codigo O debe
+ir acompafiado de contacto visual, pero no se requiere
+vocalizacién.
+
+O=Muestra espontaneamente juguetes u obje-
+tos durante la evaluacion con el ADOS-2, sos-
+teniéndolos 0 colocandolos delante de un
+
+adulto y estableciendo contacto visual con o
+sin vocalizacién.
+
+1= Muestra juguetes u objetos de una manera
+parcial 0 inconsistente (p. ej., sostiene un ob-
+jeto o lo coloca delante de un adulto sin coor-
+dinarlo con el contacto visual; o mira el obje-
+to que tiene en sus manos y se lo da a otra
+persona sin orientarse claramente hacia ella;
+o muestra objetos como se describe en 0 pero
+solo en una ocasién).
+
+2= No muestra objetos a otras personas.
+
+Apos7 Médulo 1 | 15
+
+Interacci6n social reciproca (continuacién)
+
+B10. Iniciacién espontanea de la atencién conjunta
+
+Este {tem codifica los intentos por parte del nifio de Ila-
+mar la atencién de otra persona hacia objetos que nin-
+guno de los dos estan tocando y que estan claramente
+fuera del alcance. No incluye intentos que tengan como
+propésito pedir algo.
+
+0=Usa e! contacto visual integrado claramente
+para dirigir 1a atencién de un adulto hacia un
+objeto que esta fuera del alcance mirando pri-
+mero al objeto, luego al examinador o familiar
+y nuevamente al objeto; o mostrando un cam-
+bio de la mirada de tres puntos empezando
+por el examinador o el familiar. El contacto vi-
+sual puede estar integrado con la accién de
+sefialar o con alguna vocalizacién. Un ejemplo
+claro es suficiente para asignar este codigo.
+
+1= Hace referencias parciales a un objeto que
+esta claramente fuera del alcance con el fin
+de dirigir la atencién de un adulto. Puede mi-
+rar y sefialar el objeto de manera espontanea
+0 vocalizar algo, pero no coordina ninguna de
+estas dos acciones con mirar a otra persona;
+© puede mirar un objeto y luego mirar 0 sefia-
+lar al adulto pero no volver a mirar el objeto.
+
+2 =No hay una aproximaci6n a una iniciacién es-
+pontdnea de atencién conjunta para dirigir la
+atencién del adulto hacia un objeto que esta
+fuera del alcance del nifio.
+
+‘ovevaeauesaterasnestanceemencnatseoneuesneegueaie cease nena esata
+
+B11. Respuesta a la atencién conjunta
+
+Este item codifica la respuesta del nifio al uso que hace
+el examinador de la mirada o de la accién de sefialar
+para dirigir su atencién a un objeto que esta distante.
+La codificacién no se debe ver afectada por el nivel de
+comprension del lenguaje que tenga el nifio (este debe
+seguir la direccion en la cual esta mirando 0 sefialando
+el examinador, pero no es necesario que entienda lo que
+este dijo).
+
+O = Usa la orientacién de los ojos y la cara del exa-
+minador como unico estimulo para mirar ha-
+cia lo indicado, sin que haya necesidad de se-
+fialar. El nifio debe seguir la mirada del
+examinador y girar !a cabeza o los ojos en esa
+direccién después de ver al examinador ha-
+ciéndolo; no es necesario que consiga llegar a
+ver el objeto en si.
+
+1= Sigue la accion de sefialar del examinador mi-
+rando a o en la direccién del objeto.
+
+2=No sigue la mirada del examinador ni su ac-
+cién de sefialar para orientarle hacia el objeto,
+pero mira hacia el objeto cuando se activa.
+
+3=No se orienta hacia el objeto incluso cuando
+este esta activado.
+
+16 | Apos) Médulo 1
+
+B12. Caracteristicas de las iniciaciones sociales
+
+Este es un item resumen que se centra en las caracte-
+risticas de los intentos por parte del niflo de iniciar una
+interaccién social y no en la frecuencia con que ocurren.
+Se debe prestar mayor atencién a la forma en que se
+producen las iniciaciones y a su adecuaci6n al contexto
+social. Asigne el cédigo en funcién de la mayorfa de las
+iniciaciones sociales y no simplemente de las mejores.
+
+0 = Uso efectivo de formas verbales y no verbales
+con la intencién de realizar iniciaciones socia-
+les claras hacia el examinador o hacia el fami-
+liar o cuidador. Estas iniciaciones deben ser
+adecuadas a los contextos inmediatos.
+
+1= Las iniciaciones sociales tienen caracter(sti-
+cas ligeramente inusuales. Asigne este codigo
+si estas iniciaciones se restringen a deman-
+das personales 0 si estan relacionadas con in-
+tereses marcados, pero con alguna intencién
+de implicar al familiar 0 al examinador en esos
+intereses.
+
+2 = Las iniciaciones a menudo carecen de inte-
+gracion en el contexto; o de naturaleza social.
+Asigne este cédigo si muestra alguna inicia-
+cién social claramente inapropiada, incluso si
+se producen otras iniciaciones.
+
+3 = No hay iniciaciones sociales de ningun tipo.
+
+—
+
+B13a. Cantidad de iniciaciones sociales /
+
+mantenimiento de la atencién:
+EXAMINADOR
+
+Este item se centra en el ntimero de intentos que
+hace el nifio para captar, mantener o dirigir la
+atencién del examinador; o para dirigir la atencién
+del examinador hacia objetos o acciones interesantes
+para el nifio. La codificacién de este ftem puede
+incluir palabras y vocalizaciones 0 comportamientos
+no verbales siempre que no estén relacionados con
+preocupaciones ni con conseguir objetos, sino que
+parezcan funcionar principalmente como un medio
+para establecer contacto social. Este ftem no incluye
+peticiones de ayuda ni de objetos salvo en el caso del
+cédigo 3.
+
+O=Intentos frecuentes de captar o mantener la
+atencion del examinador o de dirigiria hacia
+objetos o acciones interesantes para el nifio.
+
+1= Algunos intentos de captar, mantener o dirigir
+la atencién del examinador como se describe
+para el cddigo 0, pero que se observan con
+escasa frecuencia 0 en pocas actividades di-
+ferentes.
+
+2 = Realiza intentos ocasionales de captar, man-
+tener o dirigir la atencién del examinador, in-
+cluyendo iniciaciones que unicamente tienen
+fa intenci6n de buscar consuelo.
+
+3=Muestra relativamente poca preocupacién
+con respecto a si el examinador esta pres-
+tandole atencién o no a menos que necesite
+ayuda (p. ¢j., inicia contacto social solo para
+hacer peticiones).
+
+7=Demandas de atencién inusualmente fre-
+cuentes, intensas o excesivas.
+
+B13b. Cantidad de iniciaciones sociales /
+
+mantenimiento de la atencién:
+FAMILIAR O CUIDADOR
+
+Este item se centra en el numero de intentos que hace
+el nifio para captar, mantener o dirigir la atencion del
+familiar 0 cuidador; o para dirigir la atencién del fami-
+liar 0 cuidador hacia objetos 0 acciones interesantes
+para el nifio. Lacodificaci6n de este ftem puede incluir
+palabras y vocalizaciones o comportamientos no ver-
+bales siempre que no estén relacionados con preocu-
+paciones ni con conseguir objetos, sino que parezcan
+funcionar principalmente como un medio para esta-
+blecer contacto social. Este item no incluye peticiones
+de ayuda ni de objetos salvo en el caso de! cddigo 3.
+
+O=Intentos frecuentes de captar o mantener la
+atencién del familiar 0 cuidador o de dirigirla
+hacia objetos o acciones interesantes para el
+nifio.
+
+1= Algunos intentos de captar, mantener o dirigir
+la atencién del familiar 0 cuidador como se
+describe para el cédigo O, pero que se obser-
+van con escasa frecuencia 0 en pocas activi-
+dades diferentes.
+
+2 = Realiza intentos ocasionales de captar, man-
+tener o dirigir la atencién del familiar 0 cuida-
+dor, incluyendo iniciaciones que tienen Unica-
+mente la intencién de buscar consuelo.
+
+3=Muestra relativamente poca preocupacién
+con respecto a si el familiar o cuidador esta
+prestandole atencién 0 no a menos que ne-
+cesite ayuda (p. ej., inicia contacto social solo
+para hacer peticiones).
+
+7=Demandas de atencién inusualmente fre-
+cuentes, intensas 0 excesivas.
+
+8 = El familiar o cuidador no estuvo presente du-
+rante la aplicacién del ADOS-2.
+
+Apos7 Médulol | 17
+
+Interaccién social reciproca (continuacién)
+
+B14. Calidad de la respuesta social
+
+Este (tem resumen se centra en las respuestas sociales
+del nifio durante la evaluaci6n.
+
+O=Muestra una gama adecuada de respuestas
+que son variadas de acuerdo a las situaciones
+sociales y a las presiones inmediatas.
+
+1= Reacciona a la mayoria de los contextos so-
+ciales, pero de forma algo limitada, social-
+mente embarazosa, inapropiada, inconsisten-
+te o consistentemente negativa.
+
+2=Respuestas extrafias, estereotipadas o res-
+puestas muy poco variadas 0 que son inapro-
+piadas para el contexto.
+
+3 = Respuesta minima o inexistente a los intentos
+del examinador por implicar al nifio.
+
+ST
+
+B15. Nivel de implicacién
+
+Este ftem codifica el grado de interés y de implicacién
+en las actividades presentadas como parte de la evalua-
+cién. No se codifica aqui el grado de disfrute del nifio en
+las actividades.
+
+0 =Se implica espontaneamente y se muestra in-
+teresado en las actividades que le presenta el
+examinador de manera consistente.
+
+1= Se implica espontaneamente de forma incon-
+sistente.
+
+2=Se implica solo cuando el examinador se es-
+fuerza en obtener y mantener el! interés del
+nifio.
+
+3=No se implica cuando el examinador se es-
+fuerza en atraer el interés del nifio; 0 el nifio
+se implica durante la merienda o los juegos
+solo cuando se produce contacto fisico.
+
+18 | Apes) Médulo 1
+
+B16. Calidad general de la relacién
+
+La codificaci6n de este item es una calificacién resumen
+que refleja la valoracién general del examinador sobre
+el nivel de compenetraci6n y confort establecido con el
+nifio durante la evaluacion. La calificaci6n debe tener en
+cuenta el grado en el que el examinador ha tenido que
+modificar su propia conducta para mantener la interac-
+cidén de forma satisfactoria.
+
+0 = La interaccién entre el nifio y el examinador es
+agradable y apropiada dentro del contexto de
+la evaluacién del ADOS-2.
+
+1= La interaccion es agradable a veces, pero no
+de forma sostenida (p. ej., a veces se ha Sen-
+tido raro 0 poco natural, o el comportamiento
+del nifio ha parecido mecanico o ligeramente
+inapropiado).
+
+2=Interaccién unilateral o inusual dando como
+resultado de manera sistematica una sesién
+ligeramente incémoda.
+
+3= EI nifio muestra una consideraci6n minima
+hacia el examinador; 0 la observacién es mar-
+cadamente dificil o incémoda durante una
+parte significativa del tiempo.
+
+Juego
+
+RL
+
+Codifique de acuerdo con las expectativas correspondientes a la edad cronolégica, no en comparacién con el nivel de desarrollo o las habilidades de
+
+lenquaje expresivo estimadas.
+
+%y S
+ovewvwvaevnvosnuancananonctaeaie nena ae Aenean avec n ete tesa EAHA TAOS
+
+C1. Juego funcional con objetos
+
+Este item describe el uso apropiado de juguetes o minia-
+turas (objetos figurativos) con la intencién con la que se
+crearon. Excluya el juego que se produzca en respues-
+ta a instrucciones dadas por el familiar 0 cuidador o el
+examinador. Codifique en el ftem “C2. Imaginacién y
+creatividad” todo juego relacionado con la mufieca. Las
+miniaturas son juguetes figurativos (pequefias versiones
+de objetos reales). En este {tem no se codifica poner las
+velas en la tarta de cumpleafios.
+
+O = Juega espontaneamente con diversos jugue-
+tes de una manera convencional, incluyendo
+juegos apropiados con varias miniaturas 0 ju-
+guetes figurativos diferentes (p. ej., teléfono,
+camién, platos, materiales de la actividad de
+la fiesta de cumpleafios...). No asigne este cé-
+digo por realizar imitaciones, por reaccionar a
+las acciones provocadas por el examinador, ni
+por empujar simplemente el coche de jugue-
+te.
+
+1= Realiza algo de juego funcional espontaneo
+con al menos una miniatura o juguete figura-
+tivo. No asigne este cédigo por realizar imita-
+ciones, por reaccionar a las respuestas a las
+peticiones directas (p. ej., “Contesta al teléfo-
+no"), por empujar el coche de juguete ni por
+usar los juguetes de construccién.
+
+2 = Unicamente juega de manera adecuada con
+juguetes de causa y efecto o con juguetes de
+construcci6n; 0 juega a empujar el coche de
+juguete. Este cédigo puede incluir imitar una
+demostracién o imitar un juego mas repre-
+sentacional con otros juguetes.
+
+3=No juega con los juguetes o Unicamente lo
+hace de manera estereotipada.
+
+C2. Imaginacién y creatividad
+
+Este item describe el uso flexible y creativo de los objetos
+de manera que estos representen algo que vaya mas alla
+de las propiedades fisicas de los materiales (p. ej., algo
+mas que colocar las cucharas sobre los platos de juguete
+simplemente). Cualquier uso que se haga de !a mufieca
+se debe puntuar aqui, con el codigo que corresponda.
+
+0 = Usa espontaneamente la mufieca u otro obje-
+to como agente independiente; o usa espon-
+taneamente los objetos pata representar
+otros objetos (p. ej., simular comer los hilos
+como si fueran espaguetis).
+
+1= Realiza juego simbdlico espontaneo con la
+mufieca (p. ej., darle de comer, beber o darle
+un abrazo) o con otros objetos, pero no em-
+plea la mufieca u otros juguetes como agen-
+tes independientes o para representar otra
+cosa.
+
+2 = Imita el juego simbdlico como se describe en
+la codificaci6n 1; 0 lo imita con un sustituto;
+pero no hay juego simbolico espontaneo.
+
+3 = No hay juego simbolico espontaneo ni imita-
+do.
+
+apos7 Médulo 1 | 19
+
+
+Comportamientos estereotipados e intereses restringidos
+
+tutte
+
+avicnette
+
+oe ooaoerstvaeyeceucpucevseaegsiesiaeaneaeneeeane
+
+D1. Interés sensorial inusual en los materiales de
+juego o en las personas
+
+Codifique en este item el interés del nifio por aspectos sen-
+soriales de los juguetes o del ambiente (p. ej., olisquear, to-
+car y palpar texturas repetidamente, lamer, morder, interés
+inusual fuerte por repetir ciertos sonidos o inspeccidén vi-
+sual inusual 0 prolongada) o los comportamientos inusua-
+les asociados con estos.
+
+Si el nifio tiene una preocupacién basada en un interés sen-
+sorial, se puede codificar aqui como un interés sensorial in-
+usual, Por ejemplo, si muestra interés por las patas de una
+mesa durante un amplio periodo de tiempo, esto se codifica-
+ra en “D4. Intereses inusuales repetitivos o comportamien-
+tos estereotipados”, que se encuentra a continuacién en este
+apartado. Si esta interesado en las patas de una mesa y le
+gusta mirarlas repetidamente mientras inclina la cabeza, se
+debe codificar en “D4. Intereses inusuales repetitivos o com-
+portamientos estereotipados” si fuese un comportamiento
+persistente, pero podria codificarse aqui también por el
+componente sensorial que esta involucrado. Si al nifio le gus-
+ta mirar las patas de la mesa, las esquinas de la habitaci6n,
+las puertas del juguete de causa y efecto y las laminas de las
+persianas, pero no se preocupa demasiado por ninguno de
+estos en particular ni tampoco se mueve de forma inusual
+mientras lo hace, se le deberfa codificar aqui como intereses
+sensoriales inusuales pero no en "D4. Intereses inusuales re-
+Petitivos o comportamientos estereotipados”.
+
+Si la evaluacién del ADOS-2 se esta desarrollando en una
+habitacion con un espejo unidireccional, mirar al espejo no
+se codificara como interés sensorial inusual. En este mé-
+dulo no se codifica la accion de meterse cosas en la boca ni
+tampoco las aversiones sensoriales.
+
+O=No presenta intereses sensoriales inusuales
+ni comportamientos de busqueda sensorial.
+
+-_..__—! 1= Varios intereses sensoriales posibles pero no
+tan claros como los especificados para el cé-
+digo 2; 0 solo se observa claramente un caso
+de interés sensorial inusual o de comporta-
+miento de busqueda sensorial. Solo un “posi-
+ble” interés sensorial debe codificarse con 0.
+
+2=Interés evidente por elementos sensoriales
+de los objetos o los materiales de juego; 0 exa-
+men sensorial de si mismo o de otros. Deben
+observarse dos 0 mas ejemplos claros, los
+cuales pueden producirse durante la misma
+actividad.
+
+3 =Comportamientos de busqueda sensorial evi-
+dentes e inusuales que ocurren durante al me-
+nos dos tareas o actividades diferentes y que
+pueden interferir con la evaluacién del ADOS-2.
+
+Especifique:
+
+20) apes) Médulo 1
+
+Codifique todos los items que aparecen a continuacién sin tener como referencia el nivel de desarrollo ni las habilidades de lenguaje expresivo estimadas.
+
+om /ogysuusnateunytanunnatenaepnnn aa aus ane sououuutensen dep eveC ues uenNMeRR UES OOO RUERLUO Guu Onan ORgAOE OU ease AROEL Eta Uae AERA OUSAAONABESOUEE OOOO OURO OLTOOOAORPEROLOEUUNOOOL GEE UL AUTON Ev HOCH TERENAS
+
+soveraeieieriannaiy
+
+D3. Conducta autolesiva
+
+gua yuyacyna neta
+
+Tn
+
+mu
+
+D2. Manierismos de manos y dedos y otros
+
+manierismos complejos
+
+Codifique aqui los movimientos inusuales 0 repetitivos o
+formas de poner las manos y dedos, los brazos o todo
+el cuerpo. Aplaudir repetidamente no se codifica en este
+modulo. No incluya el balanceo del cuerpo a menos que
+involucre algo mds que el movimiento del torso. Tambori-
+lear con los dedos, morderse las ufias, enroscarse el pelo
+o chuparse el pulgar tampoco se codifican aqui. No es
+necesario que el nifio esté mirando el movimiento de sus
+manos 0 dedos para que se codifique aqui.
+
+0 =Ninguno.
+
+1= Manierismos inusuales o repetitivos de ma-
+nos y dedos o manierismos complejos que no
+son tan claros como lo que se especifica para
+el codigo 2.
+
+2 = Hay movimientos rapidos 0 retorcimientos de
+dedos evidentes; o manierismos complejos,
+estereotipias o posturas. Si son claros, pue-
+den ser breves o infrecuentes.
+
+3 =Los manierismos, tal y como se han descrito
+anteriormente, ocurren frecuentemente du-
+rante al menos dos tareas o actividades dife-
+rentes o pueden interferir con la evaluacién
+con el ADOS-2.
+
+Especifique:
+
+snags
+
+a soercasenneeen nsanrenacagi
+
+urtngnath
+
+Codifique cualquier tipo de comportamiento que impli-
+que un acto de agresién hacia si mismo, incluso cuando
+no sea claramente dafiino.
+
+0 = No intenta autolesionarse.
+
+1= Autolesi6n dudosa o posible 0 autolesi6n in-
+frecuente pero clara (p. ej., al menos se ob-
+serva un ejemplo claro de morderse su propia
+mano, de tirarse del pelo, de abofetearse su
+propia cara o de golpearse la cabeza).
+
+2 = Mas de un ejemplo claro de autolesi6n, como
+golpearse la cabeza, abofetearse la propia
+cara, tirarse del pelo o morderse.
+
+D4. Intereses inusualmente repetitivos o
+comportamientos estereotipados
+
+Codifique cualquier interés inusualmente repetitivo o
+comportamiento estereotipado, incluyendo las preocu-
+paciones por objetos o actividades inusuales tales como
+las patas de una mesa 0 los relojes de pulsera; el uso de
+juguetes de manera repetitiva y no funcional tales como
+hacer girar ruedas, alinear cosas 0 abrir y cerrar los ojos
+de la mufieca durante mas de 2 0 3 segundos; las accio-
+nes repetitivas tales como golpear cosas o ponerse los
+dedos en las orejas; y las rutinas insistentes o inusuales
+o comportamientos ritualizados tales como maneras es-
+pecificas de tocar o mover objetos o la insistencia de ha-
+cer que un adulto acttie de una manera determinada. Las
+reacciones aversivas persistentes a los estimulos sen-
+soriales (p. ej., el sonido que se produce cuando se toca
+la pistola de burbujas) que son inusuales en forma o en
+intensidad pueden ser codificadas aqui con el codigo que
+mejor corresponda. EI cédigo debe ser 2 0 3 en aquellos
+casos en los que sea necesario retirar de la habitaci6n los
+objetos que le preocupan o guardarlos en un armario (es
+decir, hacer algo mas que ponerlos en el suelo u ocultarlos
+bajo una manta para que estén fuera de la vista).
+
+O=No hubo comportamientos repetitivos ni este-
+reotipados durante la evaluaci6n con e! ADOS-
+2.
+
+1=Presencia de un interés 0 comportamiento
+que es repetitivo o estereotipado hasta el pun-
+to de ser inusual, incluyendo un gran interés
+por un juguete u objeto en particular, un in-
+terés claro por un objeto o actividad inusual
+(raro para el nivel de habilidades motoras que
+posee el nifio), una actividad inusualmente
+convertida en una rutina inusual o un interés
+claro por una parte de un objeto. Este interés
+o comportamiento surge durante otras activi-
+dades y no interfiere a la hora de llevar a cabo
+ninguna de las actividades del ADOS-2.
+
+2=Intereses 0 comportamientos claramente
+repetitivos o estereotipados, como se han
+descrito en el cédigo anterior. Estos compor-
+tamientos constituyen una minorfa sustancial
+de los intereses y comportamientos esponta-
+neos del nifio y pueden interferir con la capa-
+cidad del nifio para completar las actividades
+del ADOS-2, pero es posible dirigir la atencién
+del nifio hacia otros objetos o actividades,
+aunque sea momentdneamente.
+
+3=Los intereses o comportamientos repetitivos
+o estereotipados, como se han descrito ante-
+riormente, constituyen la mayorfa de los inte-
+reses del nifio; o el nifio muestra resistencia
+0 gran angustia ante los intentos de dirigir su
+atencion hacia otros objetos o actividades.
+
+Especifique las preocupaciones inusuales, los rituales 0 los
+comportamientos repetitivos:
+
+Apos) Médulo 1 | 21
+
+Otros comportamientos anormales
+
+Re a
+z Amenos que se indique lo contrario, codifique los siguientes items sin tener como referencia el nivel de desarrollo ni las habilidades de lenguaje =
+%, _ expresivo estimadas. €
+
+ovvvyvovy contenu. eneyeeeataceneroncc een ses genes anes ineeee ano aueenboeveeessnoniueranueeavonenensnevanuoensosueeeecacaqauveeiauvceecencaqgoeotoepssstitdeaeentcutsenseetangenpebanusveseonnieannggepernmeaniesgaeagersnni\
+AMNION MARKO ENURANHIMNUNHEMMHOHEMNAEAMMNEA
+
+El. Elevado nivel de actividad
+
+En este item valore si el nifio se queda quieto o senta-
+do al lado del examinador cuando se espera que lo haga,
+basandose en expectativas ajustadas a su nivel de desa-
+rrollo general.
+
+O =Se sienta 0 se queda quieto adecuadamente
+cuando se espera que lo haga durante la eva-
+luacion con el ADOS-2. Puede explorar la ha-
+bitacién como serfa esperable para sunivel de
+desarrollo pero no es extremadamente activo.
+
+1= Se sienta o se queda quieto cuando se espera
+claramente que lo haga (p. ej., durante la imi-
+tacion simbdlica o la fiesta de cumpleafios)
+en actividades distintas de la merienda, pero
+se mueve constantemente o se levanta del
+asiento,
+
+2 = Inquieto; es mas activo que otros nifios de su
+mismo nivel de desarrollo.
+
+3 = Se mueve sin parar y de manera enérgica de
+un lado al otro de la habitacién, de una mane-
+ra que resulta dificil interrumpirlo; el nivel de
+actividad interfiere con la evaluaci6n.
+
+7 = Muy quieto, muy poca actividad.
+
+‘wvneceosne ates cee vacances apenas vaoeuecnauionensanaenevueaceaene aun unenizuteneenes nett
+
+E2. Berrinches, agresiones, comportamientos
+negativos o disruptivos
+
+Este ftem incluye cualquier forma de enfado (molestia o
+enojo) o disrupcién que vaya mas alla de comunicar una
+leve frustracién 0 queja.
+
+O=Nose muestra enfadado (molesto 0 enojado),
+disruptivo, negativo, destructivo ni agresivo
+durante la evaluacién con el ADOS-2.
+
+1= Muestra un ejemplo leve de enfado (molestia
+© enojo), agresividad, negativismo o un com-
+portamiento intencionadamente disruptivo
+hacia el familiar 0 cuidador o hacia el exami-
+nador.
+
+2=Muestra mas de un comportamiento inten-
+cionadamente disruptivo (p. ej., golpear los
+juguetes) o moderadamente agresivo. Aqu{se
+pueden incluir los gritos fuertes.
+
+3=Muestra negativismo marcado o repetitivo,
+berrinches o agresiones mas importantes (p.
+ej., pegar o morder alos demas).
+
+22| Apoy) Médulo1
+
+E3. Ansiedad
+
+Ansiedad implica la existencia de un recelo inicial, asi
+como de signos de preocupacién mas evidentes.
+
+0 =No hay una ansiedad evidente (p. ej., no se ob-
+servan temblores, sobresaltos ni nerviosis-
+mo).
+
+1= Signos leves de ansiedad, especialmente al
+principio de la evaluacién; o marcada ansie-
+dad Unicamente en respuesta a una peticién
+especifica o a un juguete o tarea en particular.
+
+2 = Ansiedad marcada en respuesta a mas de un
+juguete o tarea o varias veces a lo largo de la
+evaluaci6n.
+
+° W Algoritmos Médulo 1
+
+Identificacién: Sexo: VarénZ] Mujer
+Fecha de nacimiento: Fecha de evaluacién:
+Edad cronoldgica: Examinador:
+
+CONVERSION DE LOS CODIGOS DE LOS [TEMS A PUNTUACIONES DE ALGORITMO Se
+Debera convertir los codigos asignados a los ftems a puntuaciones de algoritmo de
+
+acuerdo con las siguientes reglas: ONINGUNA Enel item Al “Nivel general
+—_ —_ -7—> — Enel item Al “Nivel general de lenguaje oral no ecoldlico”
+° ° 2 2 7 7 9 0 de lenguajeoralnoecolalico” © sehaasignado un codigo
+1—1 3—>2 8—>0 se ha asignado un cédigo de0,102
+de3o4.
+
+Afectaci6n social (AS)
+
+Comunicacién
+Frecuencia de la vocalizacién espontanea dirigida a otros ...
+
+Sefialar
+
+Interacci6n social recfproca
+Contacto visual inusual
+
+Disfrute compartido durante la interaCCiONn «0.0.2... ceeeseeeeeseceeeeseeeeseeteteeeeeeee (B-5)
+MOSIal ......essesessssesessseesesesesssnesesessessssavsssauesssnsececseesecnesesnssnsuesiansneacsaceneeesteneetenes (B-9)
+Iniciacidn espontanea de la atenciOn CONJUNA .....ccccsssestesestsensseetsetereteeeeee (B-10)
+Respuesta a la atenciOn CONjUNEA ......e.cceseecessseessesesesenestscenssceseacsnessseseenesennes
+
+Caracteristicas de las iniciaciones sociales ...
+
+Comportamiento restringido y repetitivo (CRR)
+Comportamientos restringidos y repetitivos
+Entonacién de las vocalizaciones 0 verbalizaciones .............::::+ee-sesseseeeereenee (A-3)
+
+Uso estereotipado 0 idiosincrasico de palabras 0 fraS@S .......ceesessseseeeeenee (A-5)
+Interés sensorial inusual en los materiales de juego 0 en las personas ....... (D-1)
+Manierismos de manos y dedos y otros manierismos complejos...............-. (D-2)
+
+Intereses inusualmente repetitivos o comportamientos estereotipados ...(D-4)
+
+ne i i si ie. ae
+
+Consulte la tabla al reverso de esta pagina para convertir la puntuacidn TOTAL GLOBAL a la clasificacién de! ADOS-2.
+
+CLASIFICACION Y DIAGNOSTICO
+Clasificacién del ADOS-2:
+
+Diagnéstico general:
+
+Copyright © 2012 by Western Psychological Services. Copyright de la edicién espaftola © 2015 by TEA Ediciones, S. A. U. Madrid. Espafia. Este ejemplar esta impreso
+‘en.DOS TIN TAS, Sile presentan un ejempiar en blanco ynegro es una reproduccién ilegal. En beneficio dela profesidn y ene! suyo propio NO LAUTILICE. Todos losderechos ADO: Médulo1 | 23
+reservados. Prohibida la reproduccién total o parcial. impreso en Espatta. Printed in Spain. A 0
+
+
+Conversion de la puntuaci6n Total global
+a la Clasificaci6n del ADOS-2
+
+CLASIFICACION DEL ADOS-2
+
+Compare la puntuacién Total global con los siguientes puntos de corte, de acuerdo al tipo de algoritmo del médulo 1 utilizado:
+
+POCAS PALABRAS O NINGUNA ALGUNAS PALABRAS
+Autismo 16 12
+Espectro autista il 8
+
+Después, asigne la clasificacién del ADOS-2 correspondiente, en funcidn de los siguientes criterios:
+
+Autismo
+= Pocas palabras o ninguna —— Total global = 16
+
+=» Algunas palabras -—>Total global = 12
+GLOBAL corte
+pero ef punto
+Espectro autista
+
+= Pocas palabras 0 ninguna ——> 11 < Total global < 15
+= Algunas palabras ——> 8 s Total global < 11
+
+GLOBAL
+
+No TEA .
+= Pocas palabras o ninguna ——> Total global < 10
+
+= Algunas palabras ——> Total global < 7
+
+Anote la clasificacién obtenida al dorso de esta pagina en el espacio “Clasificacién del ADOS-2”.

@@ -1,0 +1,699 @@
+
+Los codigos generales que se asignan en esta seccién deben completarse de acuerdo al comportamiento mostrado por el individuo a lo
+largo de toda la sesién de evaluacién. Si su comportamiento cambia cualitativamente después de un periodo de adaptacién, los cédi-
+gos deberan basarse en e! periodo posterior, donde ya se ha estabilizado el comportamiento. Los codigos deberian asignarse inmedia-
+tamente después de la evaluacién. Los cédigos se organizan de acuerdo a cinco agrupaciones principales: «A. Lenguaje y comunica-
+cién», «B, Interaccién social reciproca», «C. Imaginacién», «D. Comportamientos estereotipados e intereses restringidos» y «E. Otros
+comportamientos anormales».
+
+Lenguaje y comunicaci6n
+
+A no ser que se indique lo contrario, se debe codificar el comportamiento con relacién a lo esperado a su edad cronolégica, no en com-
+acion con su nivel de desarrollo o sus habilidades estimadas de lenguaje expresivo.
+
+ae Nivel general de lenguaje no ecolalico BD ecolalia inmediata
+El cédigo que se asigne debiera ser un reflejo de la mayoria de las La ecolalia inmediata se define como repeticiones del habla del
+verbalizaciones, no meramente de las mejores. examinador u otra persona que se dan inmediatamente después
+
+de la Ultima afirmacion o serie de afirmaciones por parte del adul-
+0 = Utiliza oraciones generalmente de forma correcta to. No se incluyen aqui las repeticiones de afirmaciones que con-
+
+(debe utilizar algunas verbalizaciones complejas de ducen a una respuesta a una pregunta del examinador 0 que se
+dos 0 més clausulas). utilizan como técnica nemotécnica en tareas especificas.
+
+1 = Cierta complejidad del habla (en ocasiones utiliza
+
+ie eaga 0 = Rara vez 0 nunca repite el habla de otra persona.
+verbalizaciones de dos o mas clausulas) pero con
+
+errores gramaticales recurrentes. 1 = Eco ocasional del habla de otros.
+
+2 = E| habla no ecolalica se compone principalmente 2 = Repite palabras o frases con regularidad, pero tam-
+de verbalizaciones de, por lo menos, 3 0 més pala- bién posee lenguaje espontaneo (puede ser este-
+bras, pero las frases simples no son elipticas’. reotipado).
+
+3 = EI habla no ecolalica consiste principalmente en 3= el habla consiste principalmente en ecolalia inme-
+frases simples. diata.
+
+Be Anormalidades del habla asociadas con autismo
+(entonacién, volumen, ritmo y velocidad)
+
+Este item se centra en las anormalidades del habla especificas del LD uso estereotipado o idiosincrasico de palabras
+autismo. Debido a la variacién que existe dentro de! espectro o frases
+
+autista, patrones del habla que son inusuales de acuerdo a las
+caracteristicas identificadas, pero que no son prototipicamente
+autistas, se deberan codificar como «1». Realice la valoracion de
+acuerdo al nivel de lenguaje expresivo del individuo. Patrones
+anormales del habla tipicamente asociados con retrasos del len-
+guaje se deberan codificar como «0».
+
+Aqui se incluye la ecolalia demorada y otras vocalizaciones alta-
+mente repetitivas con patrones de entonacién uniformes, asi
+como también el uso de palabras o frases excesivamente forma-
+les. Estas palabras o frases pueden tener una intencionalidad y
+pueden ser apropiadas a la conversacién en algiin nivel. La aten-
+cién esta centrada en la cualidad estereotipada o idiosincrasica de
+sus frases, en el inusual uso de palabras 0 formacién de vocaliza-
+ciones 0 en su asociaci6n arbitraria con algun significado en par-
+ticular. Los neologismos deberian codificarse dentro de este item,
+asi como la evidencia clara de errores en el uso de los pronombres
+1 = Poca variacion de timbre y tono; mas bien monéto- _ personales (p. ej., «tu» 0 «él/ella» que en realidad quieren decir
+
+0 = Entonaci6én que varia apropiadamente, volumen
+razonable y velocidad normal del habla, con un
+ritmo regular coordinado con la respiracion.
+
+no o exagerado, pero sin una entonacién claramen-  «yo»). Realice la valoracion de acuerdo al nivel de lenquaje expre-
+te peculiar; O tiene un volumen levemente inusual; sivo del individuo,
+
+O tiene un habla que tienda a ser inapropiadamen-
+
+te lenta 0 rapida 0 espamédica (como a saltos). 0 = Rara vez o nunca usa palabras o frases estereotipa-
+
+2 = Habla que es claramente anormal en términos de: das‘o Kdiasineradces,
+
+ser lenta y vacilante; inapropiadamente rapida; 1 = El uso de palabras o frases tiende a ser mas repeti-
+espasmédica (como a saltos) y con un ritmo irre- tivo o formal que en la mayoria de los individuos
+gular (sin que se incluya aqui el tartamudeo tipico) con el mismo nivel de complejidad, pero no es cla-
+de tal manera que existe alguna dificultad para ramente raro; U ocasionalmente produce vocaliza-
+entenderlo; entonacién rara o timbre o acento — ciones estereotipadas o hace uso de palabras raras
+inapropiado; marcadamente monotona y sin ento- _ 0 emplea frases de forma inusual, junto con otro
+naci6n («habla mecanica»); volumen consistente- lenguaje espontaneo flexible.
+
+mente:anonmal. 2 = A menudo emplea vocalizaciones estereotipadas o
+
+7 = Tartamudeo u otro trastorno de Ia fluencia verbal. palabras o frases raras, ya sea con presencia o no
+
+8 = Naa. (el habla no se da con la suficiente frecuencia de otro lenguaje.
+
+© complejidad como para evaluar entonacién/ 3 = Las frases son casi exclusivamente vocalizaciones
+ritmo/velocidad). raras o estereotipadas.
+
+1. Nota del traductor: Eliptica: Perteneciente o relativo a la elipsis. Elipsis: Figura de construccién que consiste en omitir en la oraci6n una o mas pala-
+bras necesarias para la recta construccién gramatical pero no para que resulte claro el sentido.
+
+EA ABS: tea
+
+
+ADOS Médulo 4
+
+Lenguaje y comunicacion (continuacién)
+
+= Ofrece informacién
+
+Este item se centra en el ofrecimiento espontaneo y apropiado
+por parte del individuo de informacién personal que resulta nueva
+para el examinador. No tiene que suceder dentro de un contexto
+determinado ni ser parte de una interaccién sostenida. Puede
+suceder como elaboracién o respuesta a alguna pregunta, pero
+debe incluir informacién nueva, que no esté especificada en la
+pregunta. Puede estar relacionada con los intereses del partici-
+pante pero no puede estar relacionada exclusivamente con sus
+preocupaciones. Los comentarios generales acerca de hechos
+(como por ejemplo, «gsabias que las ballenas son mamiferos?»)
+No se codifican aqui, pero se pueden considerar como parte de la
+valoracion de «conversacién» mas adelante. Los comentarios
+acerca de relaciones 0 posesiones (p. ej., «tengo dos hermanos»
+© «nuestra familia tiene un barco») se pueden codificar aqui si se
+refieren a una actividad y no es simplemente una lista de caracte-
+risticas.
+
+0 = En varias ocasiones ofrece informacién espontanea-
+mente sobre sus pensamientos, sentimientos o
+experiencias.
+
+1 = Ocasionalmente ofrece informacién de manera
+
+espontanea sobre sus pensamientos, sentimientos
+© experiencias.
+
+2=Rara vez o nunca ofrece informacion de forma
+espontanea a no ser que sea acerca de sus intereses
+circunscritos 9 preocupaciones; O informa acerca
+de hechas 0 conocimientos generales, incluyendo
+las preocupaciones o intereses circunscritos.
+
+Rigi Pide informacién
+
+La atenci6n de este item esté centrada en la expresién de interés
+espontaneo por parte del participante en las ideas, conocimiento,
+experiencias 0 reacciones del examinador. Este interés no deberia
+ser parte de una preocupacién. No se incluye dentro de este item
+el pedir informacion que no esté relacionada con el examinador,
+que sea sobre los materiales del ADOS 0 que verse sobre hechos
+particulares no especificos del examinador; estas conductas en
+cambio si deben tenerse en cuenta a la hora de codificar el item
+de «conversacion». En este item las preguntas no tienen que lle-
+var necesariamente a una conversacién sostenida. Las preguntas
+sobre relaciones o posesiones se pueden incluir aqui si se refieren
+a una actividad y no simplemente a completar una lista.
+
+0 = Le pregunta al examinador sobre sus pensamien-
+tos, sentimientos o experiencias en varias ocasio-
+nes.
+
+1 = Ocasionalmente (por lo menos un ejemplo claro)
+le pregunta al examinador sobre sus pensamien-
+tos, sentimientos o experiencias.
+
+2=Responde adecuadamente a los comentarios
+hechos por el examinador acerca de sus pensa-
+mientos, sentimientos o experiencias, pero espon-
+taneamente no hace preguntas sobre ellos.
+
+3 = Rara vez 0 nunca le pregunta al examinador acer-
+ca de sus pensamientos, sentimientos 0 experien-
+cias, ni expresa interés por ellos.
+
+edicioy
+
+(7) Narracion de sucesos
+
+La atencidn de este item esta centrada en la habilidad del partici-
+pante para elegir un hecho o circunstancia, espontaneamente o en
+respuesta a las preguntas generales del examinador, y describirlo
+de manera comprensible sin necesitar preguntas especificas para
+Qguiarlo. Debera implicar una descripcién secuencial de un hecho
+fuera de! contexto inmediato. Codifique el «mejor» ejemplo,
+teniendo en cuenta las restricciones con respecto a las preocupa-
+ciones y a las preguntas especificas que aparecen a continuacion.
+
+0 = Da un informe de un hecho no-rutinario especifico
+(p. ej., unas vacaciones, una pelicula que ha visto
+alguna vez, un viaje de compras) que no es parte
+de una preocupacién o de un marcado interés y
+que pareciera ser real. Da un informe razonable sin
+necesitar preguntas especificas para ayudarlo, pero
+puede llegar a necesitar una pregunta general para
+ayudarlo a comenzar.
+
+1 = Da un informe razonable de un hecho rutinario (p.
+ej., jugar a su juego preferido o la rutina cuando
+regresa a casa después de la escuela o el trabajo)
+que no es parte de una preocupacién o de un mar-
+cado interés y pareciera ser real. Da este informe
+sin preguntas especificas que lo guien, pero es
+posible que necesite alguna pregunta para poder
+comenzar. Se incluyen aqui las respuestas a la
+«tarea de demostracién».
+
+2 = Da informacién acerca de un hecho rutinario 0 no-
+tutinario, pero depende de las preguntas especificas
+del examinador para poder continuar; O Unicamente
+describe una situacién que no pareciera poder ser real.
+
+3 = Respuestas inconsistentes o insuficientes, inclusive
+a las preguntas especificas.
+
+a Conversaci6n
+
+La atencién de este item esta centrada en el uso de palabras y fra-
+ses con «ida y vuelta» en una conversacién social. En este item
+realice la valoracién de acuerdo al nivel de lenguaje expresivo del
+individuo. Codifique la evidencia (0 carencia de) reciprocidad no-
+verbal en «cantidad de comunicacién social reciproca» en la sec-
+cién B de este protocolo.
+
+0 = La conversacién fluye, construyéndose sobre el
+didlogo del examinador. Esta codificacién requiere
+que gran parte del habla del individuo brinde
+tanto una respuesta al habla del examinador como
+algo de conversaci6n (no necesariamente una pre-
+gunta) que se construya sobre lo que se acaba de
+decir y que permita una respuesta por parte del
+examinador (esto es, por lo menos secuencias de
+cuatro elementos: el examinador abre la conversa-
+ci6n, el individuo comenta, el examinador respon-
+de, el individuo responde a la respuesta del exa-
+minador).
+
+1 = Parte del habla del individuo incluye algo de ela-
+boracion espontanea de sus propias respuestas a
+beneficio del examinador; O da pautas y entradas
+al examinador para que pueda seguir la conversa-
+cién, pero o la cantidad de habla es menor a la
+esperada para el nivel de lenguaje expresivo del
+individuo o esta limitada en cuanto a flexibilidad.
+
+2 = Poca conversaci6n reciproca sostenida por el indi-
+viduo; puede seguir su propio tren de pensamien-
+to mas que participar en un intercambio; puede
+hacer algun ofrecimiento espontaneo de informa-
+cidn o realizar comentarios pero con escaso senti-
+do de la reciprocidad.
+
+3 = Poca habla comunicativa espontanea (aunque pueda
+haber mucha habla ecoldlica 0 no comunicativa).
+Asigne este cédigo a aquellos individuos que emiten
+algunas respuestas limitadas, pero muy escasas.
+
+
+Lenguaje y comunicacién (continuacién)
+
+Gestos descriptivos, convencionales,
+instrumentales o informativos
+
+En este item la atenci6n esta puesta en el uso de gestos descripti-
+vos para representar un objeto o hecho. El uso de gestos conven-
+cionales (p. ej., aplaudir para «bien hecho»), informativos o ins-
+trumentales (p. ej., rogar, levantar hombros, menear o sacudir la
+cabeza) reciben una puntuacién parcial. Cuando codifique este
+item incluya los comportamientos que ocurran durante «la tarea
+de demostracién» y durante toda la sesién. No obstante, el énfa-
+sis esta puesto en como el individuo utiliza gestos antes de que se
+le pida o insinde.
+
+[ _ | 0 = Uso espontaneo de varios gestos descriptivos. Los
+| gestos pueden ser tipicos o idiosincrasicos, pero
+deben ser comunicativos. Puede usar ademas ges-
+
+tos convencionales o instrumentales.
+
+1 = Algiin uso espontaneo de gestos descriptivos, pero
+exagerado o limitado en el rango o variedad de
+contextos; O uso frecuente de gestos convencio-
+nales o instrumentales, pero no descriptivos.
+
+2=Algtin uso espontaneo de gestos informativos,
+
+convencionales 0 instrumentales, pero no descrip-
+tivos.
+
+3 = Poco o ningun uso de gestos convencionales, ins-
+trumentales, informativos 0 descriptivos.
+
+8 =N.a. (p. ej., limitado por alguna discapacidad fisi-
+ca).
+
+Interaccion social reciproca
+
+Codifique en comparacién con su nivel de edad mental no-verbal.
+
+ADOS Modulo 4
+
+10. Gestos enfaticos 0 emocionales
+
+EI objetivo de este item es observar la presencia de gestos enfati-
+Cos (tales como golpear la mesa) o emocionales (como puede ser
+llevarse la mano a la boca o levantar los brazos de alegria) que a
+menudo acompanan el habla. La codificacién se debiera realizar
+en base a como se integran en el lenguaje. Otros aspectos de la
+coordinacién de gestos, tales como la integracion con la mirada,
+se deberan codificar en el item de «produccién de lenguaje y
+comunicaci6n no-verbal vinculada» o en «cualidad de los acerca-
+mientos sociales».
+
+0 =Variedad de gestos enfaticos 0 emocionales bien
+integrados en el habla.
+
+1 = Algunos gestos enfaticos 0 emocionales pero exa-
+gerados; O gestos limitados en frecuencia, en esti-
+lo, en su integraci6n en el habla o en su oportuni-
+dad o idoneidad.
+
+2 = Gestos enfaticos 0 emocionales extrafios, excesi-
+vos 0 claramente mal integrados en el habla.
+
+3 = Escasos 0 nulos gestos enfaticos o emocionales.
+
+8 = La cantidad de lenguaje espontaneo es insuficien-
+te como para poder juzgar los gestos que lo acom-
+pafian.
+
+bs Contacto visual inusual
+
+La codificacion de este item requiere que se distinga entre la mira-
+da apropiada que es clara, flexible, modulada socialmente y que
+se utiliza para una variedad de propdsitos de la que esta limitada
+por ser poco flexible, inapropiada o descontextualizada. Si el indi-
+viduo es timido al comienzo pero su mirada cambia marcada-
+mente y consistentemente a medida que se va sintiendo mas
+cémodo, no tenga en cuenta para la codificacién las primeras
+impresiones acerca de su contacto visual. Sin embargo, si el con-
+tacto visual no mejora, la codificacién se debe basar en lo obser-
+vado, a pesar de que el individuo parezca timido.
+
+i 0 = Mirada apropiada, con cambios sutiles entremez-
+
+| clados con otro tipo de comunicacion.
+
+2 = Establece un contacto visual pobremente modula-
+do socialmente para iniciar, terminar o regular una
+interacci6n social.
+
+ee Expresiones faciales dirigidas a otros
+
+Esta codificacién debe indicar si las expresiones faciales del indivi-
+duo estan dirigidas a otra persona con la intencién de comunicar
+emociones. Las expresiones faciales que se dirigen a objetos o que
+no estan dirigidas a nada en particular no se codifican aqui. Codi-
+fique las expresiones faciales apropiadas si ocurren, aunque haya
+también expresiones extrafias.
+
+0 = Dirige una variedad de expresiones faciales apro-
+piadas al examinador 0 a otra persona con la
+intencién de comunicar emociones.
+
+1 = Dirige algunas expresiones faciales al examinador
+0 a otra persona (p. ej., dirige Unicamente expre-
+siones que indiquen emociones extremas a los
+demas u ocasionalmente dirige una variedad mas
+amplia de expresiones). Se le puede asignar este
+cédigo a un individuo que tenga una variedad
+limitada de expresiones 0 que tenga expresiones
+faciales levemente inusuales, pero que dirige la
+mayoria de sus expresiones a otra persona.
+
+2 = Rara vez o nunca dirige expresiones faciales apro-
+piadas a otros.
+
+
+ADOS Médulo 4
+
+Interacci6n social reciproca (continuacién)
+
+Produccién de lenguaje y comunicacién
+no verbal vinculada
+
+El propésito de este item es codificar el grado en que, cuando el
+Participante vocaliza, esta vocalizacién esta acompajfiada de cam-
+bios sutiles en la mirada, las expresiones faciales y los gestos. Este
+item se debe codificar de acuerdo a las vocalizaciones que pro-
+duzca, independientemente de la frecuencia con que ocurran. La
+codificacién debe basarse en aquellas ocasiones mas representa-
+tivas y no simplemente en las mejores. A la hora de realizar la
+codificacién, incluya aquellas vocalizaciones empleadas para ini-
+ciar © mantener la interaccién o para responder al examinador.
+Por defecto se deberia asignar un cédigo de «8» (no codificable)
+si uno o mas de los siguientes items recibieron un cédigo de «2»:
+«Contacto visual inusual», «expresiones faciales dirigidas a otros»
+0 «gestos descriptivos, convencionales, instrumentales o informa-
+tivos»,
+
+0 = La vocalizacién en general se acompana de cam-
+bios sutiles y socialmente adecuados en los gestos,
+| las miradas y las expresiones faciales.
+
+1 = La vocalizacién se acompana de una variedad o
+frecuencia de gestos, miradas y expresiones facia-
+les anormal, limitada o inferior a la usual; O usa
+casi exclusivamente una sola modalidad (p. ¢j.,
+uso frecuente de la mirada, pero pocos gestos o
+expresiones faciales).
+
+2 = Escasa 0 nula comunicacién no verbal en conjun-
+cidn con las vocalizaciones.
+
+7 =Cierta evitacién de la mirada, en particular al
+comienzo de la entrevista, quizds debida a timi-
+dez, pero muestra cierta modulacién y coordina-
+cién de! lenguaje y las conductas no verbales.
+
+8 = N.a.; no hubo vocalizaciones; O el empleo de ges-
+tos, expresiones faciales 0 miradas socialmente
+dirigidas fue minimo 0 nulo. Este cédigo deberia
+ser asignado de forma automiatica si la ausencia de
+conjunci6n entre la vocalizacién y la comunica-
+cién no verbal se debiera a una limitada frecuen-
+cia de contacto visual, expresiones faciales o ges-
+tos.
+
+|B Placer compartido durante la interaccién
+
+Codifique la respuesta social del participante ante cualquiera de
+las actividades o la conversacién. Esta codificacién no debe utili-
+zarse para indicar el estado emocional general del individuo
+durante la entrevista. Tenga en cuenta que es esperable que los
+adultos y los adolescentes de mayor edad manifiesten su disfrute
+de una manera més sutil que cémo lo haria un nifio mas peque-
+fo. La codificacion se refiere a la habilidad del individuo para indi-
+car placer 0 goce al examinador en la interaccién, no simple-
+mente para interactuar.
+("| 0 = Muestra claros y apropiados signos de disfrute
+durante un intercambio interactivo o conversacio-
+| nal en mas de una actividad o tema de conversa-
+" cion.
+1 = Expresa algo de goce apropiado en las acciones
+del examinador; O muestra claros signos de placer
+durante una sola interaccién.
+
+2 = Expresa escaso 0 nulo placer en la interaccién con
+el examinador. Puede expresar placer en sus pro-
+pias actividades 0 en partes de la conversacién,
+pero no en los comportamientos del examinador
+© en su interacci6n con él.
+
+8 =No se puede valorar este item ya sea porque la
+interaccion existente ha sido escasa o nula o por
+otras razones.
+
+‘Baie Comunicaci6n de sus propias emociones
+
+Este item se centra en la capacidad, por parte del participante, de
+comunicar una variedad de sus propias emociones usando pala-
+bras 0 vocalizaciones, expresiones faciales, tonos de voz 0 gestos.
+El énfasis en esta codificacién esta puesto en la gama de emocio-
+nes que transmite y en la eficacia con que las transmite, mas que
+en la presencia de ciertas emociones especificas o en la coordina-
+cion de acciones y lenguaje durante su expresion. En este {tem se
+pueden codificar las descripciones de emociones elicitadas duran-
+te las preguntas socio-emocionales, asi como también los comen-
+tarios y narraciones esponténeas que surjan durante la sesion de
+evaluacién.
+
+0 =Comunica de manera efectiva una variedad de
+emociones que esta sintiendo o ha sentido.
+
+1 =Cierta descripcién de haber sentido varias emo-
+ciones, pero limitada en variedad o en capacidad
+para poder comunicarlas adecuadamente (puede
+transmitir una emocién de un modo efectivo).
+
+2 = Comunica una sola emocién con una minima des-
+cripcién de otras.
+
+3 = Escasa © nula comunicacién de sus propias emo-
+ciones.
+
+
+Interaccién social reciproca (continuacion)
+
+(8) Empatia/comentarios sobre las emociones
+de otros
+
+La atencién de este item est4 puesta en lo que el participante
+comunica sobre su comprensidn y empatia de las emociones y
+sentimientos de otros, ya sean personas reales o personajes que
+aparecen en los relatos u otras tareas. En la valoracién de este
+item se ha de excluir el «placer compartido durante la interac-
+cién» que ya ha sido codificado previamente.
+
+0 = Transmite que claramente comprende y comparte
+la emocidn de otros en emociones variadas y dife-
+rentes.
+
+1 = Transmite que en cierto grado comprende y com-
+parte la emoci6n de otros en mas de una emoci6n;
+O transmite que claramente comprende y com-
+parte 7 emocién experimentada por otro indivi-
+duo.
+
+2 = Transmite que en cierto grado comprende o com-
+parte al menos una experiencia emocional de otro
+individuo.
+
+3 = Escasa o nula manifestacién de que comprende o
+comparte estados emocionales.
+
+me «insight»
+
+Este item codifica la capacidad del participante para dar ejemplos
+espontaneos de comprensién de la naturaleza de las relaciones
+sociales. Estos pueden referirse a relaciones estables, como las que
+ocurren en la amistad 0 el matrimonio, o a situaciones interacti-
+vas, como la relacion con otros alumnos en la escuela 0 con com-
+pafieros de trabajo, que pueden ser tratadas o bien en la conver-
+sacién o como respuesta a las preguntas socioemocionales. Se
+valoran dos aspectos separados de las relaciones: (a) la naturaleza
+de relaciones especificas (p. ej., qué es la amistad) y (b) el rol del
+participante en estas relaciones.
+
+0 = Muestra varios ejemplos de comprensién de la
+naturaleza de relaciones sociales tipicas, incluyen-
+do la comprensién de su propio rol en, al menos,
+una de ellas.
+
+1 = Muestra ejemplos de comprensién de varias rela-
+ciones sociales tipicas, pero no de su propio rol
+dentro de ellas; O muestra comprensién de solo
+una relacion y de su rol en ella.
+
+2 = Muestra cierta comprensién de una sola relacién
+social, pero no necesariamente de su rol en esa
+relacion.
+
+3 = Muestra una comprensién escasa o nula de las
+relaciones sociales tipicas, con o sin conocimiento
+sobre su rol en ellas.
+
+ADOS Médulo 4
+
+ee Responsabilidad
+
+Este item se centra en la percepcién que tiene e! individuo de si
+mismo como responsable de sus propias acciones en situaciones
+cotidianas tipicas, respondiendo a normas sociales y expectativas
+comunes (desde cortarse el pelo hasta encontrar un trabajo) de
+manera independiente y activa.
+
+0 = Se ve como responsable de sus propias acciones
+en varios contextos, incluso cuando se trata de
+problemas menores de la vida diaria.
+
+1 = Brinda por lo menos / indicacién clara de percibir-
+se a si mismo como responsable de sus propias
+acciones, Para asignarle este c6digo no debe mos-
+trar mas de un ejemplo claro de falta de responsa-
+bilidad. No obstante, no es consistente a lo largo
+de varios contextos 0 no es tan evidente como en
+«0».
+
+2 = Muestra escasos indicios de sentido de la respon-
+sabilidad de sus propias acciones o muestra varios
+ejemplos claros de una falta de responsabilidad
+que si seria esperable a su edad cronolégica.
+
+[50> cualidad de los acercamientos sociales
+
+Esta es una codificacién que resume la cualidad de los intentos por
+parte del participante de iniciar una interaccion social con el exa-
+minador, no la frecuencia con que ocurren. Se debe prestar
+mayor atencién a la forma en que se dan los acercamientos y si
+son apropiados al contexto social. Asigne e! cédigo de acuerdo a
+la mayoria de los acercamientos al examinador y no simplemente
+de acuerdo a los mejores.
+
+0 = Uso efectivo de formas verbales y no-verbales para
+hacer claros acercamientos sociales hacia el exami-
+nador. Los acercamientos deben ser apropiados al
+contexto inmediato.
+
+1 =Cualidad levemente inusual de algunos acerca-
+mientos sociales. Pueden restringirse a demandas
+personales o estar relacionados con intereses pro-
+pios del individuo, pero con alguna intencién de
+incluir al examinador en ese interés.
+
+2 = Acercamientos inapropiados; muchos acercamien-
+tos carecen de integracion en el contexto; O care-
+cen de cualidad social. Aqui se incluye el hecho de
+que el individuo plantee preocupaciones pero con
+escasa intencién de implicar al examinador en
+ellas.
+
+3 = Insignificente cantidad de acercamientos sociales
+de cualquier tipo.
+
+
+ADOS Médulo 4
+
+Interaccién social reciproca (continuacién)
+
+10. Cualidad de la respuesta social
+
+Esta es una codificacién que resume las respuestas sociales del
+individuo a lo largo de la sesi6n.
+
+0=Gama de respuestas apropiadas que varian de
+acuerdo a las situaciones y presiones sociales inme-
+| diatas.
+
+1 = Muestra respuesta a la mayoria de las situaciones
+sociales, pero algo limitada, socialmente ara,
+inapropiada, inconsistente, o consistentemente
+negativa.
+
+2 = Respuestas raras 0 estereotipadas 0 respuestas con
+poca variacién o inapropiadas al contexto.
+
+3 = Minima o inexistente respuesta a los intentos por
+parte del examinador de involucrar al individuo.
+
+ie Cantidad de comunicacién social reciproca
+
+Este item se centra en la frecuencia con que ocurren los inter-
+cambios reciprocos a lo largo de la sesién usando cualquier forma
+de comunicacién. La frecuencia se define tanto por el nimero
+absoluto de ocurrencias como por la distribucion a través de una
+variedad de contextos. Este item es una codificacién de resumen
+que describe aspectos del comportamiento no-verbal y
+verbal/vocal que no necesariamente deben estar integrados pero
+que sf deben terminar en un intercambio reciproco.
+
+0 = Hace un amplio uso de comportamientos verbales
+© no verbales para obtener intercambio social (esto
+es, charlar o hacer comentarios o tener comporta-
+mientos que parecen tener una intencién de reci-
+procidad).
+
+1 =Muestra algo de comunicacién social reciproca
+(como en «0»), pero reducida en frecuencia 0 can-
+tidad o en nimero de contextos en los que se dan
+dichos comportamientos (independientemente de
+la cantidad de charla no social)
+
+2 = La mayor parte de la comunicaci6n esta relaciona-
+da 0 con un objeto (para pedir algo); O en res-
+puesta a una pregunta; O es ecolalica; O tiene que
+ver con ciertas preocupaciones. Hay poca charla
+social 0 de «ida y vuelta».
+
+3 = Escasa o nula comunicaci6n social reciproca.
+
+a Cualidad general del «rapport»
+
+Esta es una codificacion que resume el juicio general del exami-
+nador acerca del «rapport» establecido con el individuo durante la
+sesiOn. A la hora de asignar el codigo a este item el examinador
+debiera tener en cuenta, en particular, hasta que punto tuvo que
+modificar su propio comportamiento para mantener la interac-
+cién.
+
+0 = Interaccién cémoda con el examinador, apropiada
+al contexto.
+
+1 = Interaccién cémoda por momentos, pero no sos-
+tenida (p. ej., a veces se percibe como rara 0 arti-
+ficial 0 el comportamiento del individuo pareciera
+mecanico 0 ligeramente inapropiado).
+
+2 = Interacci6n unilateral o inusual convirtiéndose en
+una entrevista que es levemente incémoda de
+forma consistente o una entrevista que hubiera
+sido dificil si el examinador no hubiera estado
+constantemente re-estructurando la situacién mas
+alla de lo previsto por las actividades estandar del
+ADOS.
+
+3 = El individuo muestra poca consideracién por el
+examinador; O la entrevista resulta considerable-
+mente incémoda durante una parte significativa
+del tiempo.
+
+
+Imaginacion
+
+ADOS Médulo 4
+
+Codifique este item en comparacién con el nivel de lenguaje expresivo.
+
+= Imaginacion y creatividad
+
+Aeste item se le debe asignar un codigo que refleje el grado en que e! individuo exhibe varias formas de creatividad o inventiva duran-
+te la sesibn de evaluacién, ya sea con objetos o mediante descripciones verbales.
+
+0 = Variedad de actividades o comentarios en la conversacién que fueron creativos, originales y espontaneos.
+1 = Algunas acciones imaginadas (juegos de imaginacién) o creativas, pero limitadas en su variedad o en que ocurren solo
+en respuesta a una situaci6n estructurada (p. ej., a 
+
